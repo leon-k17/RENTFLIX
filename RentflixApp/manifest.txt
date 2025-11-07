@@ -1,0 +1,2 @@
+Main-Class: AppLauncher
+Class-Path: lib/
